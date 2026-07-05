@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RootExplorer</string>
+    <string name="root_granted">Root 权限已获取</string>
+    <string name="root_denied">无 Root 权限（只读模式）</string>
+    <string name="root_checking">正在检测 Root 权限…</string>
+    <string name="file_list">文件列表</string>
+    <string name="apk_detail">APK 详情</string>
+    <string name="text_editor">文本编辑器</string>
+    <string name="settings">设置</string>
+    <string name="delete">删除</string>
+    <string name="copy">复制</string>
+    <string name="move">移动</string>
+    <string name="rename">重命名</string>
+    <string name="permission">权限</string>
+    <string name="decompile">反编译</string>
+    <string name="install">安装</string>
+    <string name="extract">解压</string>
+    <string name="compress">压缩</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="confirm_delete">确认删除</string>
+    <string name="confirm_delete_msg">确定要删除 %1$s 吗？此操作不可撤销。</string>
+    <string name="read_only_warning">当前为只读模式，无法执行此操作。需要 Root 权限。</string>
+    <string name="storage_perm_required">需要存储权限</string>
+    <string name="storage_perm_reason">RootExplorer 需要访问存储空间来浏览和管理文件。</string>
+    <string name="dir_empty">此目录为空</string>
+    <string name="loading">加载中…</string>
+    <string name="no_files">没有文件</string>
+    <string name="file_size">大小</string>
+    <string name="last_modified">修改时间</string>
+    <string name="package_name">包名</string>
+    <string name="version_name_label">版本</string>
+    <string name="version_code_label">版本号</string>
+    <string name="target_sdk">目标 SDK</string>
+    <string name="min_sdk">最低 SDK</string>
+    <string name="signature">签名</string>
+</resources>
